@@ -1,127 +1,21 @@
+# Gustavo Vezetiv
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FGustavoVezetiv&label=Visualiza%C3%A7%C3%B5es&labelColor=%23005590&countColor=%23373737)
+I work in Tier 3 ERP support, where a discrepancy in a report can mean tracing a transaction from a fiscal document back to a business rule. I use SQL to investigate those issues and build backend applications and automations with Python and TypeScript.
 
-# Hi there, I’m Gustavo Vezetiv 👨‍💻
+## Selected projects
 
-### Backend, Data & ERP-focused Developer
+| Project | What I built |
+| --- | --- |
+| [Hub VZ](https://github.com/GustavoVezetiv/HUBControle-vz) | A personal finance hub that links reimbursements to the original card purchase. It helps me see which bills are due and how much of a projected balance depends on money coming back. Built with Next.js, TypeScript and PostgreSQL. |
+| [Gasoline](https://github.com/GustavoVezetiv/Gasoline) | A fuel-price map for a small group. We can photograph a station’s price board, extract the prices with Gemini and compare nearby stations by price, distance and how recently someone checked. |
+| [IMOBI Automation](https://github.com/GustavoVezetiv/flux.vezetiv.dev) | A Python tool for updating real estate listings. I review the proposed edits for each property, then Playwright fills the approved fields and pauses when a page needs manual attention. |
+| [Input Leaf for Samsung DeX](https://github.com/GustavoVezetiv/input-leaf) | I adapted the Android client so my PC’s mouse can move and scroll on the external DeX monitor. I tested the changes on a Galaxy S20+ with Deskflow and Shizuku. |
 
-I’m a Systems Analysis and Development graduate from IFMT, currently working as a Support Analyst N3 in ERP systems.
+## Background
 
-My work is focused on solving critical incidents, analyzing business rules, debugging data issues and building practical software solutions with **Python, Django, SQL, Docker and modern web technologies**.
+I graduated in Systems Analysis and Development from IFMT. One of my academic projects was [ÆVALIS](https://github.com/GustavoVezetiv/AeVALIS.SGAD), a Django system for teacher evaluation and institutional reporting.
 
-I’m especially interested in the intersection between **backend engineering, data, automation, DevOps and business systems**.
-
----
-
-## 🧭 What I’m currently focused on
-
-- Building and improving backend projects with **Python, Django and FastAPI**
-- Working with **SQL, PostgreSQL, data validation and ERP-related troubleshooting**
-- Studying and applying **Docker, CI/CD, cloud concepts and automation**
-- Improving my portfolio with real projects, documentation and production-oriented practices
-- Exploring paths toward **Backend, Data Engineering, BI, DevOps and Technical Solutions**
-
----
-
-## 📊 GitHub Activity
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GustavoVezetiv&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoVezetiv&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=GustavoVezetiv&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GustavoVezetiv&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## 🚀 Tech Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,ts,postgres,docker,linux,aws,react,nextjs,tailwind,figma,git,githubactions,jenkins" />
-  </a>
-</p>
-
-### Core skills
-
-**Backend & APIs**  
-Python, Django, FastAPI, Node.js, REST APIs, business rules, debugging and system integrations.
-
-**Data & BI**  
-SQL, PostgreSQL, data modeling, data validation, ETL routines, Power BI and operational reporting.
-
-**DevOps & Infrastructure**  
-Docker, Docker Compose, Linux, Git, GitHub Actions, Jenkins and CI/CD concepts.
-
-**Enterprise Systems**  
-ERP support, fiscal and operational workflows, Microsoft Dynamics 365 fundamentals and process analysis.
-
----
-
-## 📂 Featured Projects
-
-<details open>
-  <summary><b>🎓 ÆVALIS — Institutional Evaluation System</b></summary>
-  <br>
-
-  A real academic software project developed for IFMT to support teacher evaluation and institutional analysis.
-
-  **Stack:** Python, Django, PostgreSQL, HTML, CSS, JavaScript  
-  **Highlights:**
-  - Institutional evaluation workflow
-  - User-centered interface
-  - Agile project management with Scrum-inspired practices
-  - Reports and data analysis for academic decision-making
-</details>
-
-<details>
-  <summary><b>🔎 DesaparecidosMT — Social Impact Platform</b></summary>
-  <br>
-
-  A web platform focused on social impact, accessibility, performance and public information visibility.
-
-  **Stack:** React, Vite, Docker  
-  **Highlights:**
-  - Performance-oriented frontend
-  - SEO and accessibility concerns
-  - Dockerized deployment structure
-</details>
-
-<details>
-  <summary><b>🏘️ Real Estate Manager — Custom ERP-like System</b></summary>
-  <br>
-
-  A management system designed for real estate operations, focused on clients, properties, contracts, visits and financial control.
-
-  **Stack:** Python, Django, PostgreSQL  
-  **Highlights:**
-  - Relational database modeling
-  - Multiple business entities
-  - Operational workflow management
-  - Practical use case inspired by real business needs
-</details>
-
-<details>
-  <summary><b>📱 Links App — Mobile Link Manager</b></summary>
-  <br>
-
-  A mobile application for organizing links by category, focused on fast access and local persistence.
-
-  **Stack:** React Native, Expo, TypeScript  
-  **Highlights:**
-  - Local data persistence
-  - Custom categories
-  - Mobile-first interface
-  - Practical productivity use case
-</details>
-
----
+My day-to-day work includes investigating ERP incidents, validating data in SQL and explaining the impact of production issues. For backend projects I use Python, Django, FastAPI and PostgreSQL, with Docker for local environments.
 
 ## 🏆 Certifications & Learning
 
@@ -133,30 +27,10 @@ ERP support, fiscal and operational workflows, Microsoft Dynamics 365 fundamenta
 | DevOps | Docker Technical Workshops | IFMT |
 | Software Engineering | Academic research and applied projects | IFMT |
 
----
+## Away from the keyboard
 
-## 🧠 Engineering mindset
+I enjoy playing board games. 🎲
 
-I like building software that solves real operational problems.
+[Portfolio](https://vezetiv.dev/) · [LinkedIn](https://www.linkedin.com/in/gustavo-vezetiv-08416126b/) · [Email](mailto:gustavovezetiv8@gmail.com)
 
-My background in ERP support gives me a strong sense of how systems behave in production: data inconsistencies, business rule failures, fiscal workflows, user impact, urgent incidents and the need for clear technical communication.
-
-That experience shapes the way I code: with attention to maintainability, documentation, debugging and business value.
-
----
-
-## ⚡ Fun fact
-
-> “Roll for initiative!” 🎲
-
-Besides software, I’m into Dungeons & Dragons. My current character is **Thargon**, a Goliath tank.
-
-That mindset also fits how I work: staying calm under pressure, protecting the operation and helping the team move forward.
-
----
-
-## ☎️ Contact
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/gustavo-vezetiv/)
-- 📫 [Email](mailto:gustavovezetiv8@gmail.com)
-- 🌐 [Portfolio](https://vezetiv.dev)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FGustavoVezetiv&label=Visualiza%C3%A7%C3%B5es&labelColor=%23005590&countColor=%23373737)
